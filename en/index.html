@@ -2,21 +2,35 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Editorial Guidelines</title>
   <style>
-code{white-space: pre-wrap;}
+
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
+
+ul.task-list[class]{list-style: none;}
 ul.task-list li input[type="checkbox"] {
+font-size: inherit;
 width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
+
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
 pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
@@ -80,413 +94,29 @@ code span.st { color: #4070a0; }
 code span.va { color: #19177c; } 
 code span.vs { color: #4070a0; } 
 code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
-  <style type="text/css">body { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.55; color: #1d1d1f; max-width: 52em; margin: 2em auto; padding: 0 1.5em; }h1 { font-size: 1.9em; border-bottom: 2px solid #8a1c1c; padding-bottom: .2em; margin-top: 1.6em; }h2 { font-size: 1.45em; border-bottom: 1px solid #ddd; padding-bottom: .15em; margin-top: 2em; }h3 { font-size: 1.15em; margin-top: 1.5em; }h4 { font-size: 1.05em; margin-top: 1.3em; }h5 { font-size: 1em; margin: 1.2em 0 .4em; }h6 { font-size: 1em; font-weight: 600; font-style: italic; color: #5a2a1a; margin: 1.1em 0 .4em; }code { font-family: Consolas, "Courier New", monospace; font-size: .9em; background: #f3f3f3; padding: 0 .2em; border-radius: 3px; }pre { background: #f6f6f6; border: 1px solid #e2e2e2; padding: .8em 1em; overflow-x: auto; border-radius: 4px; }pre code { background: none; padding: 0; }@media screen {div.sourceCode { width: fit-content; max-width: 100%; overflow: visible; }pre, pre.sourceCode { width: fit-content; max-width: 100%; box-sizing: border-box; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }pre > code.sourceCode { white-space: pre-wrap; overflow-wrap: anywhere; }pre > code.sourceCode > span { max-width: 100%; }}table { border-collapse: collapse; margin: 1em 0; width: 100%; }th, td { border: 1px solid #d0d0d0; padding: .35em .6em; text-align: left; vertical-align: top; }th { background: #f0ece6; }blockquote { border-left: 4px solid #8a1c1c; background: #fbf6f2; margin: 1em 0; padding: .5em 1em; }img { max-width: 100%; }td img { max-height: 1.6em; vertical-align: middle; }nav#TOC { background: #fafafa; border: 1px solid #e5e5e5; padding: .5em 1.5em; }nav#TOC ul { padding-left: 1.2em; }nav#TOC:not(.klappbar) ul ul ul ul { display: none; }nav#TOC a { text-decoration: none; }nav#TOC a:hover { text-decoration: underline; }@media screen and (min-width: 1100px) {body { margin: 2em auto 2em calc(19rem + 3em); }nav#TOC { position: fixed; top: 0; left: 0; bottom: 0; width: 19rem; overflow-y: auto; margin: 0;border: 0; border-right: 1px solid #e5e5e5; padding: 1em .8em 2em 1em; font-size: .84em; line-height: 1.35; }nav#TOC ul { list-style: none; padding-left: .9em; margin: .15em 0; }nav#TOC > ul { padding-left: 0; }nav#TOC > ul > li > a { font-weight: 600; }nav#TOC li { margin: .12em 0; }}.nr { color: #8a1c1c; margin-right: .35em; font-variant-numeric: tabular-nums; }nav#TOC .nr { margin-right: .3em; }nav#TOC .toc-leiste { display: flex; gap: .4em; margin: .2em 0 .7em; }nav#TOC .toc-leiste button { font: inherit; font-size: .85em; color: #555; background: #fff; border: 1px solid #ccc;border-radius: 3px; padding: .1em .6em; cursor: pointer; }nav#TOC .toc-leiste button:hover { border-color: #8a1c1c; color: #8a1c1c; }nav#TOC.klappbar ul { list-style: none; padding-left: 1.1em; }nav#TOC.klappbar > ul { padding-left: 0; }nav#TOC.klappbar li { position: relative; }nav#TOC.klappbar li > ul { display: none; }nav#TOC.klappbar li.auf > ul { display: block; }nav#TOC.klappbar li.wurzel > ul { padding-left: 1.1em; }nav#TOC button.klapp { position: absolute; left: -1.15em; top: .15em; width: 1.1em; height: 1.1em; padding: 0; border: 0;background: none; cursor: pointer; color: #8a1c1c; font-size: .85em; line-height: 1; }nav#TOC button.klapp::before { content: "▸"; }nav#TOC li.auf > button.klapp::before { content: "▾"; }nav#TOC li.wurzel > button.klapp { display: none; }nav#TOC a.aktiv { color: #8a1c1c; font-weight: 600; }strong.offen, .offen { background: #ffe9a8; }.todo { border: 4px solid #c0392b; background: #fff4e5; padding: .3em 1.2em; margin: 1.2em 0 1.8em; border-radius: 6px; }.todo > p:first-child { font-size: 1.15em; color: #c0392b; }.tk-bsp { border-left: 3px solid #b9a99a; background: #faf8f5; padding: .5em 1em .6em; margin: .6em 0 1.1em; }.tk-text { font-family: Georgia, "Times New Roman", serif; margin: .25em 0; }.tk-seg { background: #f1e4d8; border-bottom: 1px solid #8a1c1c; }.tk-nr { color: #8a1c1c; font-weight: 600; font-size: .72em; margin-left: 1px; }.tk-erl { font-style: italic; color: #555; margin: .25em 0; }.tk-anm { font-size: .86em; color: #333; border-top: 1px solid #d8cfc6; margin: .5em 0 0; padding: .4em 0 0; list-style: none; }.tk-anm li { margin: .1em 0; padding-left: 2.1em; text-indent: -2.1em; }.tk-anm .tk-nr { display: inline-block; width: 2em; text-indent: 0; font-size: .9em; }.tk-typ { color: #777; font-size: .9em; }@media print { body { max-width: none; } nav#TOC { page-break-after: always; }nav#TOC.klappbar li > ul { display: block !important; } nav#TOC .toc-leiste, nav#TOC button.klapp { display: none; } }</style>
-  <style type="text/css">
-:root {
---kg-primary: #4d7310;
---kg-primary-hover: #3d5c0d;
---kg-primary-light: rgba(77, 115, 16, 0.10);
---kg-primary-on-dark: #8cc63f;
---kg-secondary: #2c3e50;
---kg-secondary-dark: #1a252f;
---kg-bg: #faf9f7;
---kg-bg-alt: #f3f2ef;
---kg-text: #2b2b2b;
---kg-muted: #666666;
---kg-border: #e0e0e0;
---kg-nav-h: 2.75rem;
-}
-html {
-background: var(--kg-bg);
-scroll-behavior: smooth;
-}
-@media (prefers-reduced-motion: reduce) {
-html { scroll-behavior: auto; }
-}
-body {
-font-family: "Source Sans 3", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
-font-size: 16px;
-line-height: 1.6;
-color: var(--kg-text);
-background: var(--kg-bg);
-max-width: none;
-margin: 0;
-padding: 0;
-}
-
-a {
-color: var(--kg-primary);
-}
-a:hover {
-color: var(--kg-primary-hover);
-}
-h1, h2, h3, h4, h5, h6 {
-color: var(--kg-secondary);
-font-weight: 600;
-}
-h1 {
-font-size: 2rem;
-border-bottom: 2px solid var(--kg-primary);
-margin-top: .4em;
-}
-h2 {
-font-size: 1.45rem;
-border-bottom: 1px solid var(--kg-border);
-}
-h6 {
-color: var(--kg-secondary);
-}
-th {
-background: var(--kg-bg-alt);
-color: var(--kg-secondary);
-}
-th, td {
-border-color: #d8d6d0;
-}
-blockquote {
-border-left: 4px solid var(--kg-primary);
-background: #f5f7f0;
-}
-.nr {
-color: var(--kg-primary);
-}
-.tk-bsp {
-border-left-color: #9cb07a;
-background: #f8f9f5;
-}
-.tk-seg {
-background: rgba(77, 115, 16, 0.14);
-border-bottom: 1px solid var(--kg-primary);
-}
-.tk-nr {
-color: var(--kg-primary);
-}
-
-section[id], h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] {
-scroll-margin-top: calc(var(--kg-nav-h) + 1.2rem);
-}
-
-.web-service-bar {
-background: var(--kg-secondary);
-color: rgba(255, 255, 255, 0.85);
-font-size: .78rem;
-min-height: 2.1rem;
-display: flex;
-align-items: center;
-justify-content: flex-end;
-padding: .25rem 1.8rem;
-gap: 1.1rem;
-}
-.web-service-bar a {
-color: rgba(255, 255, 255, 0.85);
-text-decoration: none;
-}
-.web-service-bar a:hover {
-color: #ffffff;
-text-decoration: underline;
-}
-.web-lang-switch {
-display: inline-flex;
-align-items: center;
-border: 1px solid rgba(255, 255, 255, 0.35);
-border-radius: 3px;
-overflow: hidden;
-margin-left: .2rem;
-}
-.web-lang-switch a {
-padding: .1rem .5rem;
-font-weight: 600;
-letter-spacing: .04em;
-text-decoration: none;
-}
-.web-lang-switch a:hover {
-background: rgba(255, 255, 255, 0.12);
-text-decoration: none;
-}
-.web-lang-switch a.aktiv {
-background: rgba(255, 255, 255, 0.2);
-color: #ffffff;
-}
-
-header.web-header-main {
-background: var(--kg-bg);
-border-bottom: 1px solid var(--kg-border);
-padding: 1.15rem 1.8rem;
-}
-.web-brand {
-display: inline-flex;
-align-items: center;
-gap: 1.15rem;
-text-decoration: none;
-color: inherit;
-}
-.web-brand-logo {
-height: 3.6rem;
-width: auto;
-display: block;
-}
-.web-brand-divider {
-align-self: stretch;
-width: 1px;
-min-height: 3.6rem;
-background: var(--kg-border);
-}
-.web-brand-project {
-display: flex;
-flex-direction: column;
-justify-content: center;
-gap: .28rem;
-}
-.web-brand-wordmark {
-font-size: 2.15rem;
-font-weight: 700;
-letter-spacing: -0.03em;
-line-height: 1;
-white-space: nowrap;
-}
-.web-brand-base {
-color: var(--kg-secondary);
-}
-.web-brand-accent {
-color: var(--kg-primary);
-}
-.web-brand-tagline {
-font-size: .72rem;
-font-weight: 700;
-letter-spacing: .13em;
-line-height: 1.2;
-text-transform: uppercase;
-color: var(--kg-primary);
-white-space: nowrap;
-}
-
-nav.web-nav-bar {
-position: sticky;
-top: 0;
-z-index: 100;
-background: var(--kg-primary);
-color: #ffffff;
-min-height: var(--kg-nav-h);
-display: flex;
-align-items: stretch;
-flex-wrap: wrap;
-padding: 0 1.4rem;
-box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-}
-nav.web-nav-bar a {
-color: #ffffff;
-text-decoration: none;
-font-size: .92rem;
-font-weight: 500;
-padding: .6rem 1rem;
-display: inline-flex;
-align-items: center;
-gap: .3rem;
-white-space: nowrap;
-transition: background-color .12s;
-}
-nav.web-nav-bar a:hover {
-color: #ffffff;
-background: rgba(0, 0, 0, 0.14);
-}
-nav.web-nav-bar a.aktiv {
-background: rgba(0, 0, 0, 0.22);
-font-weight: 600;
-}
-nav.web-nav-bar .web-nav-spacer {
-flex: 1 1 auto;
-}
-
-.web-layout {
-display: block;
-}
-main.web-main {
-background: #ffffff;
-padding: 1.8rem 2.4rem 3.5rem;
-box-sizing: border-box;
-}
-main.web-main > * {
-max-width: 52em;
-}
-
-nav#TOC {
-background: var(--kg-bg-alt);
-border: 0;
-border-bottom: 1px solid var(--kg-border);
-padding: 1rem 1.2rem 1.4rem;
-margin: 0;
-}
-nav#TOC a {
-color: var(--kg-text);
-}
-nav#TOC a:hover {
-color: var(--kg-primary);
-}
-nav#TOC a.aktiv {
-color: var(--kg-primary);
-font-weight: 600;
-}
-nav#TOC button.klapp {
-color: var(--kg-primary);
-}
-nav#TOC .toc-leiste button:hover {
-border-color: var(--kg-primary);
-color: var(--kg-primary);
-}
-@media screen and (min-width: 1100px) {
-body {
-margin: 0;
-}
-.web-layout {
-display: flex;
-align-items: flex-start;
-}
-nav#TOC {
-position: sticky;
-top: var(--kg-nav-h);
-left: auto;
-bottom: auto;
-flex: 0 0 19.5rem;
-width: 19.5rem;
-max-height: calc(100vh - var(--kg-nav-h));
-overflow-y: auto;
-box-sizing: border-box;
-border-bottom: 0;
-border-right: 1px solid var(--kg-border);
-padding: 1.1rem .9rem 2rem 1.1rem;
-font-size: .85rem;
-line-height: 1.38;
-}
-main.web-main {
-flex: 1 1 auto;
-min-width: 0;
-padding: 2rem 3rem 4rem;
-min-height: calc(100vh - var(--kg-nav-h));
-}
-main.web-main > * {
-max-width: 52em;
-margin-left: auto;
-margin-right: auto;
-}
-}
-
-@media screen and (max-width: 760px) {
-.web-service-bar {
-padding: .25rem 1rem;
-}
-header.web-header-main {
-padding: .85rem 1rem;
-}
-.web-brand {
-gap: .7rem;
-}
-.web-brand-logo {
-height: 2.5rem;
-}
-.web-brand-divider {
-min-height: 2.5rem;
-}
-.web-brand-wordmark {
-font-size: 1.45rem;
-}
-.web-brand-tagline {
-display: none;
-}
-nav.web-nav-bar {
-padding: 0 .4rem;
-}
-nav.web-nav-bar a {
-padding: .5rem .7rem;
-font-size: .86rem;
-}
-main.web-main {
-padding: 1.2rem 1.2rem 2.5rem;
-}
-}
-
-.web-hinweis {
-background: #f5f7f0;
-border: 1px solid #d5e0c2;
-border-left: 4px solid var(--kg-primary);
-border-radius: 3px;
-padding: .65em 1em;
-margin: 0 auto 1.4em;
-font-size: .92em;
-color: #2f3b1e;
-}
-.web-hinweis a {
-color: var(--kg-primary);
-font-weight: 600;
-}
-
-.web-nach-oben {
-text-align: right;
-margin: 1.8em 0 .4em;
-}
-.web-nach-oben a {
-display: inline-flex;
-align-items: center;
-gap: .3em;
-font-size: .84rem;
-font-weight: 500;
-color: var(--kg-primary);
-background: var(--kg-bg);
-border: 1px solid #d8d6d0;
-border-radius: 4px;
-padding: .25em .75em;
-text-decoration: none;
-transition: background-color .12s, border-color .12s;
-}
-.web-nach-oben a:hover {
-background: #f2f6ea;
-border-color: var(--kg-primary);
-color: var(--kg-primary-hover);
-}
-
-footer.web-fuss {
-background: var(--kg-secondary);
-color: rgba(255, 255, 255, 0.82);
-font-size: .86rem;
-padding: 1.3rem 1.8rem;
-display: flex;
-flex-wrap: wrap;
-justify-content: space-between;
-align-items: center;
-gap: .6rem 1.5rem;
-border-top: 3px solid var(--kg-primary);
-}
-footer.web-fuss a {
-color: var(--kg-primary-on-dark);
-text-decoration: none;
-}
-footer.web-fuss a:hover {
-color: #ffffff;
-text-decoration: underline;
-}
-.web-fuss-links {
-display: flex;
-flex-wrap: wrap;
-gap: .4rem 1.2rem;
-}
 @media print {
-.web-service-bar,
-header.web-header-main,
-nav.web-nav-bar,
-footer.web-fuss,
-.web-hinweis,
-.web-nach-oben {
-display: none;
+html {
+color-scheme: light only;
 }
-main.web-main {
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
 padding: 0;
 }
+p, h2, h3 {
+orphans: 3;
+widows: 3;
 }
-</style>
-  <!--[if lt IE 9]>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
-  <![endif]-->
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">body { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.55; color: #1d1d1f; max-width: 52em; margin: 2em auto; padding: 0 1.5em; }h1 { font-size: 1.9em; border-bottom: 2px solid #8a1c1c; padding-bottom: .2em; margin-top: 1.6em; }h2 { font-size: 1.45em; border-bottom: 1px solid #ddd; padding-bottom: .15em; margin-top: 2em; }h3 { font-size: 1.15em; margin-top: 1.5em; }h4 { font-size: 1.05em; margin-top: 1.3em; }h5 { font-size: 1em; margin: 1.2em 0 .4em; }h6 { font-size: 1em; font-weight: 600; font-style: italic; color: #5a2a1a; margin: 1.1em 0 .4em; }code { font-family: Consolas, "Courier New", monospace; font-size: .9em; background: #f3f3f3; padding: 0 .2em; border-radius: 3px; }pre { background: #f6f6f6; border: 1px solid #e2e2e2; padding: .8em 1em; overflow-x: auto; border-radius: 4px; }pre code { background: none; padding: 0; }@media screen {div.sourceCode { width: fit-content; max-width: 100%; overflow: visible; }pre, pre.sourceCode { width: fit-content; max-width: 100%; box-sizing: border-box; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }pre > code.sourceCode { white-space: pre-wrap; overflow-wrap: anywhere; }pre > code.sourceCode > span { max-width: 100%; }}table { border-collapse: collapse; margin: 1em 0; width: 100%; }th, td { border: 1px solid #d0d0d0; padding: .35em .6em; text-align: left; vertical-align: top; }th { background: #f0ece6; }blockquote { border-left: 4px solid #8a1c1c; background: #fbf6f2; margin: 1em 0; padding: .5em 1em; }img { max-width: 100%; }td img { max-height: 1.6em; vertical-align: middle; }nav#TOC { background: #fafafa; border: 1px solid #e5e5e5; padding: .5em 1.5em; }nav#TOC ul { padding-left: 1.2em; }nav#TOC:not(.klappbar) ul ul ul ul { display: none; }nav#TOC a { text-decoration: none; }nav#TOC a:hover { text-decoration: underline; }@media screen and (min-width: 1100px) {body { margin: 2em auto 2em calc(19rem + 3em); }nav#TOC { position: fixed; top: 0; left: 0; bottom: 0; width: 19rem; overflow-y: auto; margin: 0;border: 0; border-right: 1px solid #e5e5e5; padding: 1em .8em 2em 1em; font-size: .84em; line-height: 1.35; }nav#TOC ul { list-style: none; padding-left: .9em; margin: .15em 0; }nav#TOC > ul { padding-left: 0; }nav#TOC > ul > li > a { font-weight: 600; }nav#TOC li { margin: .12em 0; }}.nr { color: #8a1c1c; margin-right: .35em; font-variant-numeric: tabular-nums; }nav#TOC .nr { margin-right: .3em; }nav#TOC .toc-leiste { display: flex; gap: .4em; margin: .2em 0 .7em; }nav#TOC .toc-leiste button { font: inherit; font-size: .85em; color: #555; background: #fff; border: 1px solid #ccc;border-radius: 3px; padding: .1em .6em; cursor: pointer; }nav#TOC .toc-leiste button:hover { border-color: #8a1c1c; color: #8a1c1c; }nav#TOC.klappbar ul { list-style: none; padding-left: 1.1em; }nav#TOC.klappbar > ul { padding-left: 0; }nav#TOC.klappbar li { position: relative; }nav#TOC.klappbar li > ul { display: none; }nav#TOC.klappbar li.auf > ul { display: block; }nav#TOC.klappbar li.wurzel > ul { padding-left: 1.1em; }nav#TOC button.klapp { position: absolute; left: -1.15em; top: .15em; width: 1.1em; height: 1.1em; padding: 0; border: 0;background: none; cursor: pointer; color: #8a1c1c; font-size: .85em; line-height: 1; }nav#TOC button.klapp::before { content: "▸"; }nav#TOC li.auf > button.klapp::before { content: "▾"; }nav#TOC li.wurzel > button.klapp { display: none; }nav#TOC a.aktiv { color: #8a1c1c; font-weight: 600; }strong.offen, .offen { background: #ffe9a8; }.todo { border: 4px solid #c0392b; background: #fff4e5; padding: .3em 1.2em; margin: 1.2em 0 1.8em; border-radius: 6px; }.todo > p:first-child { font-size: 1.15em; color: #c0392b; }.tk-bsp { border-left: 3px solid #b9a99a; background: #faf8f5; padding: .5em 1em .6em; margin: .6em 0 1.1em; }.tk-text { font-family: Georgia, "Times New Roman", serif; margin: .25em 0; }.tk-seg { background: #f1e4d8; border-bottom: 1px solid #8a1c1c; }.tk-nr { color: #8a1c1c; font-weight: 600; font-size: .72em; margin-left: 1px; }.tk-erl { font-style: italic; color: #555; margin: .25em 0; }.tk-anm { font-size: .86em; color: #333; border-top: 1px solid #d8cfc6; margin: .5em 0 0; padding: .4em 0 0; list-style: none; }.tk-anm li { margin: .1em 0; padding-left: 2.1em; text-indent: -2.1em; }.tk-anm .tk-nr { display: inline-block; width: 2em; text-indent: 0; font-size: .9em; }.tk-typ { color: #777; font-size: .9em; }@media print { body { max-width: none; } nav#TOC { page-break-after: always; }nav#TOC.klappbar li > ul { display: block !important; } nav#TOC .toc-leiste, nav#TOC button.klapp { display: none; } }</style>
+  <style type="text/css">:root {--kg-primary: #4d7310;--kg-primary-hover: #3d5c0d;--kg-primary-light: rgba(77, 115, 16, 0.10);--kg-primary-on-dark: #8cc63f;--kg-secondary: #2c3e50;--kg-secondary-dark: #1a252f;--kg-bg: #faf9f7;--kg-bg-alt: #f3f2ef;--kg-text: #2b2b2b;--kg-muted: #666666;--kg-border: #e0e0e0;--kg-nav-h: 2.75rem;}html {background: var(--kg-bg);scroll-behavior: smooth;}@media (prefers-reduced-motion: reduce) {html { scroll-behavior: auto; }}body {font-family: "Source Sans 3", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;font-size: 16px;line-height: 1.6;color: var(--kg-text);background: var(--kg-bg);max-width: none;margin: 0;padding: 0;}a {color: var(--kg-primary);}a:hover {color: var(--kg-primary-hover);}h1, h2, h3, h4, h5, h6 {color: var(--kg-secondary);font-weight: 600;}h1 {font-size: 2rem;border-bottom: 2px solid var(--kg-primary);margin-top: .4em;}h2 {font-size: 1.45rem;border-bottom: 1px solid var(--kg-border);}h6 {color: var(--kg-secondary);}th {background: var(--kg-bg-alt);color: var(--kg-secondary);}th, td {border-color: #d8d6d0;}blockquote {border-left: 4px solid var(--kg-primary);background: #f5f7f0;}.nr {color: var(--kg-primary);}.tk-bsp {border-left-color: #9cb07a;background: #f8f9f5;}.tk-seg {background: rgba(77, 115, 16, 0.14);border-bottom: 1px solid var(--kg-primary);}.tk-nr {color: var(--kg-primary);}section[id], h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] {scroll-margin-top: calc(var(--kg-nav-h) + 1.2rem);}.web-service-bar {background: var(--kg-secondary);color: rgba(255, 255, 255, 0.85);font-size: .78rem;min-height: 2.1rem;display: flex;align-items: center;justify-content: flex-end;padding: .25rem 1.8rem;gap: 1.1rem;}.web-service-bar a {color: rgba(255, 255, 255, 0.85);text-decoration: none;}.web-service-bar a:hover {color: #ffffff;text-decoration: underline;}.web-lang-switch {display: inline-flex;align-items: center;border: 1px solid rgba(255, 255, 255, 0.35);border-radius: 3px;overflow: hidden;margin-left: .2rem;}.web-lang-switch a {padding: .1rem .5rem;font-weight: 600;letter-spacing: .04em;text-decoration: none;}.web-lang-switch a:hover {background: rgba(255, 255, 255, 0.12);text-decoration: none;}.web-lang-switch a.aktiv {background: rgba(255, 255, 255, 0.2);color: #ffffff;}header.web-header-main {background: var(--kg-bg);border-bottom: 1px solid var(--kg-border);padding: 1.15rem 1.8rem;}.web-brand {display: inline-flex;align-items: center;gap: 1.15rem;text-decoration: none;color: inherit;}.web-brand-logo {height: 3.6rem;width: auto;display: block;}.web-brand-divider {align-self: stretch;width: 1px;min-height: 3.6rem;background: var(--kg-border);}.web-brand-project {display: flex;flex-direction: column;justify-content: center;gap: .28rem;}.web-brand-wordmark {font-size: 2.15rem;font-weight: 700;letter-spacing: -0.03em;line-height: 1;white-space: nowrap;}.web-brand-base {color: var(--kg-secondary);}.web-brand-accent {color: var(--kg-primary);}.web-brand-tagline {font-size: .72rem;font-weight: 700;letter-spacing: .13em;line-height: 1.2;text-transform: uppercase;color: var(--kg-primary);white-space: nowrap;}nav.web-nav-bar {position: sticky;top: 0;z-index: 100;background: var(--kg-primary);color: #ffffff;min-height: var(--kg-nav-h);display: flex;align-items: stretch;flex-wrap: wrap;padding: 0 1.4rem;box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);}nav.web-nav-bar a {color: #ffffff;text-decoration: none;font-size: .92rem;font-weight: 500;padding: .6rem 1rem;display: inline-flex;align-items: center;gap: .3rem;white-space: nowrap;transition: background-color .12s;}nav.web-nav-bar a:hover {color: #ffffff;background: rgba(0, 0, 0, 0.14);}nav.web-nav-bar a.aktiv {background: rgba(0, 0, 0, 0.22);font-weight: 600;}nav.web-nav-bar .web-nav-spacer {flex: 1 1 auto;}.web-layout {display: block;}main.web-main {background: #ffffff;padding: 1.8rem 2.4rem 3.5rem;box-sizing: border-box;}main.web-main > * {max-width: 52em;}nav#TOC {background: var(--kg-bg-alt);border: 0;border-bottom: 1px solid var(--kg-border);padding: 1rem 1.2rem 1.4rem;margin: 0;}nav#TOC a {color: var(--kg-text);}nav#TOC a:hover {color: var(--kg-primary);}nav#TOC a.aktiv {color: var(--kg-primary);font-weight: 600;}nav#TOC button.klapp {color: var(--kg-primary);}nav#TOC .toc-leiste button:hover {border-color: var(--kg-primary);color: var(--kg-primary);}@media screen and (min-width: 1100px) {body {margin: 0;}.web-layout {display: flex;align-items: flex-start;}nav#TOC {position: sticky;top: var(--kg-nav-h);left: auto;bottom: auto;flex: 0 0 19.5rem;width: 19.5rem;max-height: calc(100vh - var(--kg-nav-h));overflow-y: auto;box-sizing: border-box;border-bottom: 0;border-right: 1px solid var(--kg-border);padding: 1.1rem .9rem 2rem 1.1rem;font-size: .85rem;line-height: 1.38;}main.web-main {flex: 1 1 auto;min-width: 0;padding: 2rem 3rem 4rem;min-height: calc(100vh - var(--kg-nav-h));}main.web-main > * {max-width: 52em;margin-left: auto;margin-right: auto;}}@media screen and (max-width: 760px) {.web-service-bar {padding: .25rem 1rem;}header.web-header-main {padding: .85rem 1rem;}.web-brand {gap: .7rem;}.web-brand-logo {height: 2.5rem;}.web-brand-divider {min-height: 2.5rem;}.web-brand-wordmark {font-size: 1.45rem;}.web-brand-tagline {display: none;}nav.web-nav-bar {padding: 0 .4rem;}nav.web-nav-bar a {padding: .5rem .7rem;font-size: .86rem;}main.web-main {padding: 1.2rem 1.2rem 2.5rem;}}.web-hinweis {background: #f5f7f0;border: 1px solid #d5e0c2;border-left: 4px solid var(--kg-primary);border-radius: 3px;padding: .65em 1em;margin: 0 auto 1.4em;font-size: .92em;color: #2f3b1e;}.web-hinweis a {color: var(--kg-primary);font-weight: 600;}.web-nach-oben {text-align: right;margin: 1.8em 0 .4em;}.web-nach-oben a {display: inline-flex;align-items: center;gap: .3em;font-size: .84rem;font-weight: 500;color: var(--kg-primary);background: var(--kg-bg);border: 1px solid #d8d6d0;border-radius: 4px;padding: .25em .75em;text-decoration: none;transition: background-color .12s, border-color .12s;}.web-nach-oben a:hover {background: #f2f6ea;border-color: var(--kg-primary);color: var(--kg-primary-hover);}footer.web-fuss {background: var(--kg-secondary);color: rgba(255, 255, 255, 0.82);font-size: .86rem;padding: 1.3rem 1.8rem;display: flex;flex-wrap: wrap;justify-content: space-between;align-items: center;gap: .6rem 1.5rem;border-top: 3px solid var(--kg-primary);}footer.web-fuss a {color: var(--kg-primary-on-dark);text-decoration: none;}footer.web-fuss a:hover {color: #ffffff;text-decoration: underline;}.web-fuss-links {display: flex;flex-wrap: wrap;gap: .4rem 1.2rem;}@media print {.web-service-bar,header.web-header-main,nav.web-nav-bar,footer.web-fuss,.web-hinweis,.web-nach-oben {display: none;}main.web-main {padding: 0;}}</style>
 </head>
 <body>
 <div class="web-service-bar"><a href="https://kgparl.de/impressum/" target="_blank" rel="noopener">Imprint</a><a href="https://kgparl.de/datenschutz/" target="_blank" rel="noopener">Privacy</a><span class="web-lang-switch" aria-label="Sprache / Language"><a href="../index.html">DE</a><a href="index.html" class="aktiv">EN</a></span></div>
@@ -797,33 +427,33 @@ yet been edited, are also predominantly brief minutes of decisions.</p>
 groups held in the archives of the political foundations:</p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Parliamentary group</th>
 <th>Archive</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>CDU/CSU</td>
 <td>Archiv für Christlich-Demokratische Politik</td>
 </tr>
-<tr class="even">
+<tr>
 <td>SPD</td>
 <td>Archiv der sozialen Demokratie</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>FDP</td>
 <td>Archiv des Liberalismus</td>
 </tr>
-<tr class="even">
+<tr>
 <td>CSU Land group</td>
 <td>Archiv für Christlich-Soziale Politik</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>Greens</td>
 <td>Archiv Grünes Gedächtnis</td>
 </tr>
-<tr class="even">
+<tr>
 <td>PDS/Die Linke</td>
 <td>Archiv Demokratischer Sozialismus</td>
 </tr>
@@ -987,31 +617,31 @@ tomorrow morning? At 6 already?]).</li>
 <h3><span class="nr">2.5</span> Characters</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Character</th>
 <th>Use</th>
 <th>Example</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>–</code> (en dash)</td>
 <td>dash and range dash</td>
 <td>»Zeit: 17.10–19.25 Uhr«</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>»…«</code> and <code>›…‹</code></td>
 <td>only these quotation marks (guillemets), also for titles of
 newspapers, magazines and agencies and for quotations. In very rare
 cases as distancing emphasis (»Endlösung«).</td>
 <td>»Spiegel«, »dpa«</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>’</code> (U+2019)</td>
 <td>apostrophe for omissions</td>
 <td>»’75«, »hab’«, »’ne«</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>½</code>, <code>¾</code>, <code>⅝</code></td>
 <td>fractions; written out in transcriptions</td>
 <td></td>
@@ -1741,10 +1371,10 @@ identifier (<code>xml:id</code>), which uniquely identifies the file and
 as a rule also corresponds to the file name (in exceptional cases there
 may be deviations; the permanent URL is formed from the file name). For
 this reason, the file name of published minutes is not changed.</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;?xml</span><span class="ot"> version=</span><span class="st">&quot;1.0&quot;</span><span class="ot"> encoding=</span><span class="st">&quot;UTF-8&quot;</span><span class="fu">?&gt;</span></span>
+<div class="sourceCode" id="cb1"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;?xml</span> <span class="ot">version=</span><span class="st">&quot;1.0&quot;</span> <span class="ot">encoding=</span><span class="st">&quot;UTF-8&quot;</span><span class="fu">?&gt;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;?xml-model</span> href=&quot;https://raw.githubusercontent.com/Fraktionsprotokolle-de/fraktionsprotokolle_web/main/xml_schema/fraktionsprotokolle.rng&quot; type=&quot;application/xml&quot; schematypens=&quot;http://relaxng.org/ns/structure/1.0&quot;<span class="fu">?&gt;</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;?xml-model</span> href=&quot;https://raw.githubusercontent.com/Fraktionsprotokolle-de/fraktionsprotokolle_web/main/xml_schema/fraktionsprotokolle.sch&quot; type=&quot;application/xml&quot; schematypens=&quot;http://purl.oclc.org/dsdl/schematron&quot;<span class="fu">?&gt;</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">TEI</span><span class="ot"> xmlns=</span><span class="st">&quot;http://www.tei-c.org/ns/1.0&quot;</span><span class="ot"> xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN&quot;</span><span class="ot"> rendition=</span><span class="st">&quot;fraktionsprotokolle&quot;</span>&gt;</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">TEI</span> <span class="ot">xmlns=</span><span class="st">&quot;http://www.tei-c.org/ns/1.0&quot;</span> <span class="ot">xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN&quot;</span> <span class="ot">rendition=</span><span class="st">&quot;fraktionsprotokolle&quot;</span>&gt;</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">teiHeader</span>&gt;</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>        …</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">teiHeader</span>&gt;</span>
@@ -1760,48 +1390,48 @@ this reason, the file name of published minutes is not changed.</p>
 <h3><span class="nr">4.3</span> Metadata (<code>&lt;teiHeader&gt;</code>)</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Element</th>
 <th>Content</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>&lt;titleStmt&gt;</code></td>
 <td>designation of the document (e.g. »Fraktionssitzung (Transkription
 von Kompaktkassette)« [group meeting (transcription of compact
 cassette)]), name of the editorial programme, persons involved in the
 editing</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>&lt;editionStmt&gt;</code></td>
 <td>version and editing status of the file</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>&lt;publicationStmt&gt;</code>,
 <code>&lt;seriesStmt&gt;</code></td>
 <td>publishing institution (KGParl), licence, machine-readable
 information on the edition</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>&lt;notesStmt&gt;</code></td>
 <td>further notes on the edition; for documents not captured <em>born
 digital</em>, the bibliographic reference of the first publication,
 otherwise the reference to the edition volumes appearing in
 parallel</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>&lt;sourceDesc&gt;</code></td>
 <td>information on the source: archive, shelfmark, designation, short
 description, physical form (paper or sound recording) and extent (pages
 or minutes)</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>&lt;encodingDesc&gt;</code></td>
 <td>brief information on the preparation (spelling, corrections,
 interventions in the text)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>&lt;profileDesc&gt;</code></td>
 <td>parliamentary group, electoral term, date, beginning and end, place
 and chair of the meeting; document type
@@ -1858,11 +1488,11 @@ be expanded to improve findability and visibility).</li>
 <li>The session outline contains <strong>no explanatory or
 textual-critical notes</strong>.</li>
 </ul>
-<div class="sourceCode" id="cb3"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">div</span><span class="ot"> type=</span><span class="st">&quot;SVPListe&quot;</span>&gt;</span>
+<div class="sourceCode" id="cb3"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">div</span> <span class="ot">type=</span><span class="st">&quot;SVPListe&quot;</span>&gt;</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">head</span>&gt;Sitzungsverlauf:&lt;/<span class="kw">head</span>&gt;</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">list</span><span class="ot"> type=</span><span class="st">&quot;SVP&quot;</span>&gt;</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">item</span><span class="ot"> xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_SVP-1&quot;</span><span class="ot"> corresp=</span><span class="st">&quot;#spd-12_1991-01-14-t1230_WN_div_SVP-1&quot;</span>&gt;A. Bericht zur Golf-Krise und zum Vorgehen der UdSSR in Litauen.&lt;/<span class="kw">item</span>&gt;</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">item</span><span class="ot"> xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_SVP-2&quot;</span><span class="ot"> corresp=</span><span class="st">&quot;#spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;B. Entschließungsantrag zur Situation in Litauen und in der Sowjetunion.&lt;/<span class="kw">item</span>&gt;</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">list</span> <span class="ot">type=</span><span class="st">&quot;SVP&quot;</span>&gt;</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">item</span> <span class="ot">xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_SVP-1&quot;</span> <span class="ot">corresp=</span><span class="st">&quot;#spd-12_1991-01-14-t1230_WN_div_SVP-1&quot;</span>&gt;A. Bericht zur Golf-Krise und zum Vorgehen der UdSSR in Litauen.&lt;/<span class="kw">item</span>&gt;</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">item</span> <span class="ot">xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_SVP-2&quot;</span> <span class="ot">corresp=</span><span class="st">&quot;#spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;B. Entschließungsantrag zur Situation in Litauen und in der Sowjetunion.&lt;/<span class="kw">item</span>&gt;</span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">list</span>&gt;</span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">div</span>&gt;</span></code></pre></div>
 <p>Existing <strong>lists of names</strong> are also documented in the
@@ -1873,9 +1503,9 @@ parliamentary group: some persons never signed in, others left early,
 others again are listed although they were evidently not present. For
 more recent minutes with many persons present, they are usually omitted.
 Long lists are captured as a paragraph, not as a list:</p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">div</span><span class="ot"> type=</span><span class="st">&quot;Anwesenheitsliste&quot;</span>&gt;</span>
+<div class="sourceCode" id="cb4"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">div</span> <span class="ot">type=</span><span class="st">&quot;Anwesenheitsliste&quot;</span>&gt;</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">head</span>&gt;Anwesend:&lt;/<span class="kw">head</span>&gt;</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">p</span>&gt;&lt;<span class="kw">name</span><span class="ot"> type=</span><span class="st">&quot;Person&quot;</span><span class="ot"> role=</span><span class="st">&quot;Erwaehnung&quot;</span><span class="ot"> ref=</span><span class="st">&quot;#…&quot;</span>&gt;Müller&lt;/<span class="kw">name</span>&gt;, &lt;<span class="kw">name</span><span class="ot"> type=</span><span class="st">&quot;Person&quot;</span><span class="ot"> role=</span><span class="st">&quot;Erwaehnung&quot;</span><span class="ot"> ref=</span><span class="st">&quot;#…&quot;</span>&gt;Schmidt&lt;/<span class="kw">name</span>&gt;, …&lt;/<span class="kw">p</span>&gt;</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">p</span>&gt;&lt;<span class="kw">name</span> <span class="ot">type=</span><span class="st">&quot;Person&quot;</span> <span class="ot">role=</span><span class="st">&quot;Erwaehnung&quot;</span> <span class="ot">ref=</span><span class="st">&quot;#…&quot;</span>&gt;Müller&lt;/<span class="kw">name</span>&gt;, &lt;<span class="kw">name</span> <span class="ot">type=</span><span class="st">&quot;Person&quot;</span> <span class="ot">role=</span><span class="st">&quot;Erwaehnung&quot;</span> <span class="ot">ref=</span><span class="st">&quot;#…&quot;</span>&gt;Schmidt&lt;/<span class="kw">name</span>&gt;, …&lt;/<span class="kw">p</span>&gt;</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">div</span>&gt;</span></code></pre></div>
 </section>
 <section id="442-text-of-the-minutes-and-sections-body-div" class="level4">
@@ -1892,11 +1522,11 @@ divided into paragraphs (<code>&lt;p&gt;</code>), only exceptionally
 into lists (<code>&lt;list&gt;</code>) or tables
 (<code>&lt;table&gt;</code>).</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">body</span>&gt;</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">div</span><span class="ot"> type=</span><span class="st">&quot;SVP&quot;</span><span class="ot"> xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_div_SVP-1&quot;</span>&gt;</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">div</span> <span class="ot">type=</span><span class="st">&quot;SVP&quot;</span> <span class="ot">xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_div_SVP-1&quot;</span>&gt;</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">head</span>&gt;[A.]&lt;/<span class="kw">head</span>&gt;</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">p</span>&gt;…&lt;/<span class="kw">p</span>&gt;</span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">div</span>&gt;</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">div</span><span class="ot"> type=</span><span class="st">&quot;SVP&quot;</span><span class="ot"> xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">div</span> <span class="ot">type=</span><span class="st">&quot;SVP&quot;</span> <span class="ot">xml:id=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;</span>
 <span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">head</span>&gt;[B.]&lt;/<span class="kw">head</span>&gt;</span>
 <span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">p</span>&gt;…&lt;/<span class="kw">p</span>&gt;</span>
 <span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">div</span>&gt;</span>
@@ -1920,7 +1550,7 @@ enumerations. They do not replace paragraphs and are used sparingly.</p>
 in the text are permitted but are used with care (see <em>Principles of
 text capture</em>); simple <strong>enumerations</strong> can often be
 captured as manually numbered paragraphs. A list looks like this:</p>
-<div class="sourceCode" id="cb6"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">list</span><span class="ot"> type=</span><span class="st">&quot;undefined&quot;</span>&gt;</span>
+<div class="sourceCode" id="cb6"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">list</span> <span class="ot">type=</span><span class="st">&quot;undefined&quot;</span>&gt;</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">item</span>&gt;&lt;<span class="kw">label</span>&gt;1.&lt;/<span class="kw">label</span>&gt;&lt;<span class="kw">p</span>&gt;Text 1&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">item</span>&gt;</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">item</span>&gt;&lt;<span class="kw">label</span>&gt;2.&lt;/<span class="kw">label</span>&gt;&lt;<span class="kw">p</span>&gt;Text 2&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">item</span>&gt;</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">list</span>&gt;</span></code></pre></div>
@@ -1966,8 +1596,8 @@ valid throughout the project.</p>
 (<code>role=&quot;Erwaehnung&quot;</code>) and linked to the ID from the database
 of persons. In this way every mention can be attributed to a specific
 person.</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">name</span><span class="ot"> type=</span><span class="st">&quot;Person&quot;</span><span class="ot"> role=</span><span class="st">&quot;Erwaehnung&quot;</span><span class="ot"> ref=</span><span class="st">&quot;#ScheelWalter_1953-10-06&quot;</span>&gt;Scheel&lt;/<span class="kw">name</span>&gt;</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">name</span><span class="ot"> type=</span><span class="st">&quot;Person&quot;</span><span class="ot"> role=</span><span class="st">&quot;Sprecher&quot;</span><span class="ot"> ref=</span><span class="st">&quot;#BrandtWilly_1949-09-07&quot;</span>&gt;Brandt&lt;/<span class="kw">name</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb7"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">name</span> <span class="ot">type=</span><span class="st">&quot;Person&quot;</span> <span class="ot">role=</span><span class="st">&quot;Erwaehnung&quot;</span> <span class="ot">ref=</span><span class="st">&quot;#ScheelWalter_1953-10-06&quot;</span>&gt;Scheel&lt;/<span class="kw">name</span>&gt;</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">name</span> <span class="ot">type=</span><span class="st">&quot;Person&quot;</span> <span class="ot">role=</span><span class="st">&quot;Sprecher&quot;</span> <span class="ot">ref=</span><span class="st">&quot;#BrandtWilly_1949-09-07&quot;</span>&gt;Brandt&lt;/<span class="kw">name</span>&gt;</span></code></pre></div>
 <p>The IDs are as a rule »speaking« IDs: for members of parliament,
 surname, first name and date of entry into the Bundestag; for other
 persons mostly surname and first name, supplemented where necessary.
@@ -1978,52 +1608,52 @@ do not have a speaking ID.</p>
 <p><strong>Which parts of a name are encoded:</strong></p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Case</th>
 <th>Encoding</th>
 <th>Example (encoded part in <strong>bold</strong>)</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>first names, titles, academic degrees</td>
 <td>not encoded</td>
 <td>Adolf <strong>Freiherr Spies von Büllesheim</strong></td>
 </tr>
-<tr class="even">
+<tr>
 <td>nobiliary particles, name affixes (»von«, »Graf«, »Baron«)</td>
 <td>encoded</td>
 <td><strong>Freiherr Spies von Büllesheim</strong></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>inflected forms (genitive s, »-schen«)</td>
 <td>encoded</td>
 <td>»<strong>Brandts</strong> Regierung«, »die
 <strong>Schmidtschen</strong> Gesetze«</td>
 </tr>
-<tr class="even">
+<tr>
 <td>name as part of a technical term</td>
 <td>not encoded (in case of doubt, the decision depends on whether the
 character of a name predominates); part of the keyword index</td>
 <td>Hallstein-Doktrin</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>name standing on its own</td>
 <td>encoded</td>
 <td>»die Doktrin <strong>Breschnews</strong>«</td>
 </tr>
-<tr class="even">
+<tr>
 <td>companies, associations, media and the like</td>
 <td>encoded as an organisation with <code>&lt;term&gt;</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>fictional/literary characters</td>
 <td>as a rule not encoded; a short note if necessary; titles of works in
 quotation marks</td>
 <td>»Faust«, but: Gretchen</td>
 </tr>
-<tr class="even">
+<tr>
 <td>names that cannot be attributed</td>
 <td>encoded as an unidentified person, short note if necessary</td>
 <td></td>
@@ -2050,9 +1680,9 @@ as keywords, with unique identifiers and links to authority data. In the
 texts they are encoded and linked with the element
 <code>&lt;term&gt;</code>. This also applies to newspapers within
 bibliographic references.</p>
-<div class="sourceCode" id="cb8"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">term</span><span class="ot"> ref=</span><span class="st">&quot;#NATO&quot;</span>&gt;NATO&lt;/<span class="kw">term</span>&gt;-Gipfel</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">term</span><span class="ot"> ref=</span><span class="st">&quot;#Spiegel&quot;</span>&gt;Spiegel&lt;/<span class="kw">term</span>&gt;</span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">term</span><span class="ot"> ref=</span><span class="st">&quot;#IGM&quot;</span>&gt;IG Metall&lt;/<span class="kw">term</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">term</span> <span class="ot">ref=</span><span class="st">&quot;#NATO&quot;</span>&gt;NATO&lt;/<span class="kw">term</span>&gt;-Gipfel</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">term</span> <span class="ot">ref=</span><span class="st">&quot;#Spiegel&quot;</span>&gt;Spiegel&lt;/<span class="kw">term</span>&gt;</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">term</span> <span class="ot">ref=</span><span class="st">&quot;#IGM&quot;</span>&gt;IG Metall&lt;/<span class="kw">term</span>&gt;</span></code></pre></div>
 <p>Organisations and keywords are being encoded step by step. This has
 largely been done in the newly edited minutes, but not yet in the older
 holdings. In the text of older files, the earlier
@@ -2076,26 +1706,26 @@ is placed at the end of this segment, its text in paragraphs
 (<code>&lt;p&gt;</code>).</p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Kind</th>
 <th><code>@type</code></th>
 <th>Use</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>textual-critical</td>
 <td><code>critical</code></td>
 <td>textual form, transcription problems, editorial interventions, gaps,
 interjections, beginning/end of a recording</td>
 </tr>
-<tr class="even">
+<tr>
 <td>explanatory</td>
 <td><code>comment</code></td>
 <td>explanation of matters of fact, persons, parliamentary materials,
 media reports, etc.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>in the original</td>
 <td><code>source</code></td>
 <td>marks a remark that is already contained in the original and is
@@ -2103,7 +1733,7 @@ reproduced in the text</td>
 </tr>
 </tbody>
 </table>
-<div class="sourceCode" id="cb9"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>Wir gedenken &lt;<span class="kw">seg</span><span class="ot"> type=</span><span class="st">&quot;note&quot;</span>&gt;unseres Freundes Willi&lt;<span class="kw">note</span><span class="ot"> xml:id=</span><span class="st">&quot;spd-07_1972-11-29-t1510_WN_1&quot;</span><span class="ot"> type=</span><span class="st">&quot;comment&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;Willi Richter war als Gewerkschaftsfunktionär und MdB in den ersten beiden Wahlperioden maßgeblich an der Mitbestimmungsgesetzgebung (beispielsweise der Montanmitbestimmung) beteiligt.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;, der am Montag dieser Woche verstorben ist.</span></code></pre></div>
+<div class="sourceCode" id="cb9"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>Wir gedenken &lt;<span class="kw">seg</span> <span class="ot">type=</span><span class="st">&quot;note&quot;</span>&gt;unseres Freundes Willi&lt;<span class="kw">note</span> <span class="ot">xml:id=</span><span class="st">&quot;spd-07_1972-11-29-t1510_WN_1&quot;</span> <span class="ot">type=</span><span class="st">&quot;comment&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;Willi Richter war als Gewerkschaftsfunktionär und MdB in den ersten beiden Wahlperioden maßgeblich an der Mitbestimmungsgesetzgebung (beispielsweise der Montanmitbestimmung) beteiligt.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;, der am Montag dieser Woche verstorben ist.</span></code></pre></div>
 <p><strong>Notes in the original</strong> occur mainly in the CDU/CSU
 minutes, which are contemporary transcripts of tapes and in the original
 often note that something could not be understood. Such (meta-)comments
@@ -2113,7 +1743,7 @@ the brackets; the note (<code>type=&quot;source&quot;</code>) reads »Anmerkung 
 der Vorlage.« (Note in the original.) (see <em>Textual criticism</em>,
 <a href="#verbatim-minutes-produced-at-the-time">3.2.2.3, »Verbatim
 minutes produced at the time«</a>).</p>
-<div class="sourceCode" id="cb10"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span><span class="ot"> type=</span><span class="st">&quot;note&quot;</span>&gt;(Nennt seinen Namen, den das Band nicht aufgenommen hat.)&lt;<span class="kw">note</span><span class="ot"> xml:id=</span><span class="st">&quot;…_5&quot;</span><span class="ot"> type=</span><span class="st">&quot;source&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;Anmerkung in der Vorlage.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span> <span class="ot">type=</span><span class="st">&quot;note&quot;</span>&gt;(Nennt seinen Namen, den das Band nicht aufgenommen hat.)&lt;<span class="kw">note</span> <span class="ot">xml:id=</span><span class="st">&quot;…_5&quot;</span> <span class="ot">type=</span><span class="st">&quot;source&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;Anmerkung in der Vorlage.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
 <p>Incidents recorded in the original (applause, laughter, etc.), by
 contrast, are encoded as <code>&lt;incident&gt;</code> with
 <code>resp=&quot;#vorlage&quot;</code> (see <em>Interjections and other
@@ -2129,7 +1759,7 @@ easily, and are linked to the deceased person via <code>@corresp</code>.
 <code>@corresp</code> can contain only one person; if an obituary
 concerns several persons, it is divided as sensibly as possible into
 several sections.</p>
-<div class="sourceCode" id="cb11"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span><span class="ot"> type=</span><span class="st">&quot;necrology&quot;</span><span class="ot"> corresp=</span><span class="st">&quot;#BruenenEberhard_1949-09-07&quot;</span>&gt;Eberhard &lt;<span class="kw">name</span><span class="ot"> type=</span><span class="st">&quot;Person&quot;</span><span class="ot"> role=</span><span class="st">&quot;Erwaehnung&quot;</span><span class="ot"> ref=</span><span class="st">&quot;#BruenenEberhard_1949-09-07&quot;</span>&gt;Brünen&lt;/<span class="kw">name</span>&gt;, der im Alter von 74 Jahren gestern verstorben ist. […] Ich wollte nur, dass wir dieses Genossen gedenken.&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb11"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span> <span class="ot">type=</span><span class="st">&quot;necrology&quot;</span> <span class="ot">corresp=</span><span class="st">&quot;#BruenenEberhard_1949-09-07&quot;</span>&gt;Eberhard &lt;<span class="kw">name</span> <span class="ot">type=</span><span class="st">&quot;Person&quot;</span> <span class="ot">role=</span><span class="st">&quot;Erwaehnung&quot;</span> <span class="ot">ref=</span><span class="st">&quot;#BruenenEberhard_1949-09-07&quot;</span>&gt;Brünen&lt;/<span class="kw">name</span>&gt;, der im Alter von 74 Jahren gestern verstorben ist. […] Ich wollte nur, dass wir dieses Genossen gedenken.&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
 </section>
 <section id="414-bibliographic-references-and-parliamentary-materials-bibl" class="level3">
 <h3><span class="nr">4.14</span> Bibliographic references and parliamentary materials
@@ -2146,7 +1776,7 @@ conventions and value lists</em>.</p>
 <p>Literature is linked to the edition&#39;s Zotero group library;
 <code>@corresp</code> contains the key of the Zotero entry. Surnames of
 authors and editors are set in small capitals.</p>
-<div class="sourceCode" id="cb12"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;single-item&quot;</span><span class="ot"> corresp=</span><span class="st">&quot;63XASUZT&quot;</span>&gt;Peter &lt;<span class="kw">hi</span><span class="ot"> rendition=</span><span class="st">&quot;#smcap&quot;</span>&gt;Glotz&lt;/<span class="kw">hi</span>&gt;: Die Linke nach dem Sieg des Westens. Stuttgart 1992.&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;single-item&quot;</span> <span class="ot">corresp=</span><span class="st">&quot;63XASUZT&quot;</span>&gt;Peter &lt;<span class="kw">hi</span> <span class="ot">rendition=</span><span class="st">&quot;#smcap&quot;</span>&gt;Glotz&lt;/<span class="kw">hi</span>&gt;: Die Linke nach dem Sieg des Westens. Stuttgart 1992.&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
 <p>So far, such a link exists mainly for minutes from the 7th and 8th
 electoral terms onwards. In retro-digitised minutes, which often use
 short titles, it is frequently still missing.</p>
@@ -2179,8 +1809,8 @@ where applicable. For historical reasons, the edition contains both
 references to PDFs (which at present run via an internal URL resolver)
 and references to the DIP via the Bundestag&#39;s permalink. (It is planned
 to harmonise the two models for the digital edition.)</p>
-<div class="sourceCode" id="cb13"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;dip&quot;</span>&gt;Zu den Entschließungsanträgen zur Lage in der Golfregion und in Litauen vgl. den</span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;external&quot;</span><span class="ot"> target=</span><span class="st">&quot;https://dip.bundestag.de/vorgang/entschlie%C3%9Fungsantrag-zur-erkl%C3%A4rung-der-bundesregierung-zur-lage-in-der-golfregion/137248&quot;</span>&gt;Vorgang 137248&lt;/<span class="kw">ref</span>&gt;.</span>
+<div class="sourceCode" id="cb13"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;dip&quot;</span>&gt;Zu den Entschließungsanträgen zur Lage in der Golfregion und in Litauen vgl. den</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;external&quot;</span> <span class="ot">target=</span><span class="st">&quot;https://dip.bundestag.de/vorgang/entschlie%C3%9Fungsantrag-zur-erkl%C3%A4rung-der-bundesregierung-zur-lage-in-der-golfregion/137248&quot;</span>&gt;Vorgang 137248&lt;/<span class="kw">ref</span>&gt;.</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
 </section>
 <section id="4144-specific-printed-papers-and-plenary-records-btd-btp-brd-brp" class="level4">
@@ -2197,9 +1827,9 @@ plenary records are encoded with <code>type=&quot;btd&quot;</code> or
 website generates a link to the document on the German Bundestag&#39;s
 website. Correspondingly, there are <code>brd</code> and
 <code>brp</code> for the Bundesrat.</p>
-<div class="sourceCode" id="cb14"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;btp&quot;</span>&gt;&lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;external&quot;</span><span class="ot"> target=</span><span class="st">&quot;12/34&quot;</span>&gt;BT Plenarprotokoll 12/34&lt;/<span class="kw">ref</span>&gt;&lt;/<span class="kw">bibl</span>&gt;</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;btd&quot;</span>&gt;&lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;external&quot;</span><span class="ot"> target=</span><span class="st">&quot;12/1179&quot;</span>&gt;BT Drs. 12/1179&lt;/<span class="kw">ref</span>&gt;&lt;/<span class="kw">bibl</span>&gt;</span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;brp&quot;</span>&gt;147. Sitzung des Bundesrats am TT.MM.JJJJ, S. …&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;btp&quot;</span>&gt;&lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;external&quot;</span> <span class="ot">target=</span><span class="st">&quot;12/34&quot;</span>&gt;BT Plenarprotokoll 12/34&lt;/<span class="kw">ref</span>&gt;&lt;/<span class="kw">bibl</span>&gt;</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;btd&quot;</span>&gt;&lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;external&quot;</span> <span class="ot">target=</span><span class="st">&quot;12/1179&quot;</span>&gt;BT Drs. 12/1179&lt;/<span class="kw">ref</span>&gt;&lt;/<span class="kw">bibl</span>&gt;</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;brp&quot;</span>&gt;147. Sitzung des Bundesrats am TT.MM.JJJJ, S. …&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
 </section>
 <section id="4145-cabinet-minutes-kbp" class="level4">
 <h4><span class="nr">4.14.5</span> Cabinet minutes (<code>kbp</code>)</h4>
@@ -2207,15 +1837,15 @@ website. Correspondingly, there are <code>brd</code> and
 Government&#39;s cabinet meetings have been linked to the online edition of
 the Federal Archives. For historical reasons, such links are very rare
 at present.</p>
-<div class="sourceCode" id="cb15"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;kbp&quot;</span>&gt;&lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;external&quot;</span><span class="ot"> target=</span><span class="st">&quot;https://kabinettsprotokolle.bundesarchiv.de/protokoll/d4eb6b94-2304-41d5-894d-a62cc3616cbd&quot;</span>&gt;4. Kabinettssitzung am 20. Februar 1991; Die Kabinettsprotokolle der Bundesregierung 1991, online&lt;/<span class="kw">ref</span>&gt;&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb15"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;kbp&quot;</span>&gt;&lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;external&quot;</span> <span class="ot">target=</span><span class="st">&quot;https://kabinettsprotokolle.bundesarchiv.de/protokoll/d4eb6b94-2304-41d5-894d-a62cc3616cbd&quot;</span>&gt;4. Kabinettssitzung am 20. Februar 1991; Die Kabinettsprotokolle der Bundesregierung 1991, online&lt;/<span class="kw">ref</span>&gt;&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
 </section>
 <section id="4146-online-sources-and-official-gazettes-online-vobl" class="level4">
 <h4><span class="nr">4.14.6</span> Online sources and official gazettes (<code>online</code>,
 <code>VOBl</code>)</h4>
 <p>The URL is given in <code>@corresp</code>. For online sources, the
 date of access belongs in the reference.</p>
-<div class="sourceCode" id="cb16"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;online&quot;</span><span class="ot"> corresp=</span><span class="st">&quot;https://…&quot;</span>&gt;Bezeichnung der Webseite …&lt;/<span class="kw">bibl</span>&gt;</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span><span class="ot"> type=</span><span class="st">&quot;VOBl&quot;</span><span class="ot"> corresp=</span><span class="st">&quot;https://…&quot;</span>&gt;Verordnungsblatt …&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb16"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;online&quot;</span> <span class="ot">corresp=</span><span class="st">&quot;https://…&quot;</span>&gt;Bezeichnung der Webseite …&lt;/<span class="kw">bibl</span>&gt;</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">bibl</span> <span class="ot">type=</span><span class="st">&quot;VOBl&quot;</span> <span class="ot">corresp=</span><span class="st">&quot;https://…&quot;</span>&gt;Verordnungsblatt …&lt;/<span class="kw">bibl</span>&gt;</span></code></pre></div>
 </section>
 </section>
 <section id="415-references-ref" class="level3">
@@ -2223,29 +1853,29 @@ date of access belongs in the reference.</p>
 <p>References are encoded with <code>&lt;ref&gt;</code>.</p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th><code>@type</code></th>
 <th>Target</th>
 <th><code>@target</code></th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>internal</code></td>
 <td>passage in the <strong>same</strong> file</td>
 <td><code>#ID of the DIV etc.</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>internal</code></td>
 <td><strong>other</strong> set of minutes</td>
 <td><code>filename.xml</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>internal</code></td>
 <td>passage in <strong>other</strong> minutes</td>
 <td><code>filename.xml#ID</code> (ID of the section)</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>external</code></td>
 <td>resource outside the edition, such as parliamentary materials or
 websites</td>
@@ -2255,13 +1885,13 @@ preceding <code>#</code>)</td>
 </tbody>
 </table>
 <div class="sourceCode" id="cb17"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- passage in the same file: section B --&gt;</span></span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;internal&quot;</span><span class="ot"> target=</span><span class="st">&quot;#spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;siehe SVP B&lt;/<span class="kw">ref</span>&gt;</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;internal&quot;</span> <span class="ot">target=</span><span class="st">&quot;#spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;siehe SVP B&lt;/<span class="kw">ref</span>&gt;</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- other set of minutes --&gt;</span></span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;internal&quot;</span><span class="ot"> target=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN.xml&quot;</span>&gt;Sitzung vom 14. Januar 1991&lt;/<span class="kw">ref</span>&gt;</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;internal&quot;</span> <span class="ot">target=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN.xml&quot;</span>&gt;Sitzung vom 14. Januar 1991&lt;/<span class="kw">ref</span>&gt;</span>
 <span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- section B in other minutes --&gt;</span></span>
-<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">ref</span><span class="ot"> type=</span><span class="st">&quot;internal&quot;</span><span class="ot"> target=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN.xml#spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;SVP B der Sitzung vom 14. Januar 1991&lt;/<span class="kw">ref</span>&gt;</span></code></pre></div>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">ref</span> <span class="ot">type=</span><span class="st">&quot;internal&quot;</span> <span class="ot">target=</span><span class="st">&quot;spd-12_1991-01-14-t1230_WN.xml#spd-12_1991-01-14-t1230_WN_div_SVP-2&quot;</span>&gt;SVP B der Sitzung vom 14. Januar 1991&lt;/<span class="kw">ref</span>&gt;</span></code></pre></div>
 <p>The <code>#</code> means »in this document«. In references to other
 files, it is preceded by the file name with the extension
 <code>.xml</code> – not <code>.html</code>, even though the website
@@ -2308,7 +1938,7 @@ or its cause, where appropriate with a reasoned conjecture about its
 content (for wordings see <em>Textual criticism</em>, <a href="#3323-illegible-or-incomprehensible">3.3.2.3</a>). The note is not
 mandatory. The attribute <code>@reason</code> is <strong>not</strong>
 used; the cause, if any, is given in the note.</p>
-<div class="sourceCode" id="cb20"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span><span class="ot"> type=</span><span class="st">&quot;note&quot;</span>&gt;&lt;<span class="kw">gap</span>/&gt;&lt;<span class="kw">note</span><span class="ot"> xml:id=</span><span class="st">&quot;…_12&quot;</span><span class="ot"> type=</span><span class="st">&quot;critical&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;An dieser Stelle ist für einige Sekunden ein Störgeräusch zu hören.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb20"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span> <span class="ot">type=</span><span class="st">&quot;note&quot;</span>&gt;&lt;<span class="kw">gap</span>/&gt;&lt;<span class="kw">note</span> <span class="ot">xml:id=</span><span class="st">&quot;…_12&quot;</span> <span class="ot">type=</span><span class="st">&quot;critical&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;An dieser Stelle ist für einige Sekunden ein Störgeräusch zu hören.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
 <p>In the verbatim minutes of the CDU/CSU parliamentary group, gaps were
 often already noted by the typists at the time. Such a remark remains in
 the text and is marked as a note in the original (see
@@ -2321,12 +1951,12 @@ count of votes or an adjournment), this is encoded as an incident with
 <code>&lt;incident&gt;</code> (see <em>Interjections and other
 incidents</em>). The description gives the approximate duration and what
 can be heard on the recording:</p>
-<div class="sourceCode" id="cb21"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span><span class="ot"> resp=</span><span class="st">&quot;#…&quot;</span>&gt;(Die Aufnahme läuft etwa 20 Sekunden weiter, während die Fraktion die Vorlage liest.)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb21"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span> <span class="ot">resp=</span><span class="st">&quot;#…&quot;</span>&gt;(Die Aufnahme läuft etwa 20 Sekunden weiter, während die Fraktion die Vorlage liest.)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt;</span></code></pre></div>
 <p>Whether the passage is additionally explained with
 <code>&lt;seg type=&quot;note&quot;&gt;</code> and a textual-critical note
 (<code>&lt;note type=&quot;critical&quot;&gt;</code>) is at the editors&#39;
 discretion:</p>
-<div class="sourceCode" id="cb22"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span><span class="ot"> type=</span><span class="st">&quot;note&quot;</span>&gt;&lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span><span class="ot"> resp=</span><span class="st">&quot;#…&quot;</span>&gt;(Kurze Pause.)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt;&lt;<span class="kw">note</span><span class="ot"> xml:id=</span><span class="st">&quot;…_12&quot;</span><span class="ot"> type=</span><span class="st">&quot;critical&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;In der Pause ist ein Klopfen zu hören. Im Hintergrund sind Gespräche zu hören.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb22"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">seg</span> <span class="ot">type=</span><span class="st">&quot;note&quot;</span>&gt;&lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span> <span class="ot">resp=</span><span class="st">&quot;#…&quot;</span>&gt;(Kurze Pause.)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt;&lt;<span class="kw">note</span> <span class="ot">xml:id=</span><span class="st">&quot;…_12&quot;</span> <span class="ot">type=</span><span class="st">&quot;critical&quot;</span>&gt;&lt;<span class="kw">p</span>&gt;In der Pause ist ein Klopfen zu hören. Im Hintergrund sind Gespräche zu hören.&lt;/<span class="kw">p</span>&gt;&lt;/<span class="kw">note</span>&gt;&lt;/<span class="kw">seg</span>&gt;</span></code></pre></div>
 <p>The element <code>&lt;pause&gt;</code> is no longer used in the audio
 transcriptions. It may still occur in files edited earlier; there the
 duration is given in the attribute <code>@dur</code> in the ISO format
@@ -2348,8 +1978,8 @@ applause, laughter, unrest, hissing, pauses in the recording (see
 contemporary CDU/CSU verbatim minutes), otherwise the ID of the member
 of the editorial team who noticed it while listening.</li>
 </ul>
-<div class="sourceCode" id="cb23"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">p</span>&gt;Nein, hier wollen wir &lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span><span class="ot"> resp=</span><span class="st">&quot;#vorlage&quot;</span>&gt;(An dieser Stelle lachen alle.)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt; etwas tun.&lt;/<span class="kw">p</span>&gt;</span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span><span class="ot"> resp=</span><span class="st">&quot;#BearbeiterIn&quot;</span>&gt;(Zwischenruf Wehner: Nein!)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt;</span></code></pre></div>
+<div class="sourceCode" id="cb23"><pre class="sourceCode xml"><code class="sourceCode xml"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">p</span>&gt;Nein, hier wollen wir &lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span> <span class="ot">resp=</span><span class="st">&quot;#vorlage&quot;</span>&gt;(An dieser Stelle lachen alle.)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt; etwas tun.&lt;/<span class="kw">p</span>&gt;</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">incident</span>&gt;&lt;<span class="kw">desc</span> <span class="ot">resp=</span><span class="st">&quot;#BearbeiterIn&quot;</span>&gt;(Zwischenruf Wehner: Nein!)&lt;/<span class="kw">desc</span>&gt;&lt;/<span class="kw">incident</span>&gt;</span></code></pre></div>
 </section>
 
 <p class="web-nach-oben"><a href="#top" aria-label="Back to top">&#8593; Back to top</a></p>
@@ -2369,36 +1999,36 @@ file name follows the pattern:</p>
 <pre><code>[fraktion]-[WP]_[JJJJ]-[MM]-[TT]-t[HHMM]_[Typ].xml</code></pre>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Component</th>
 <th>Rule</th>
 <th>Example</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>fraktion</code></td>
 <td>abbreviation of the parliamentary group/Land group in lower case:
 <code>cdu-csu</code>, <code>csu-lg</code>, <code>spd</code>,
 <code>fdp</code>, <code>gruene</code>, <code>pds</code></td>
 <td><code>spd</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>WP</code></td>
 <td>electoral term (Wahlperiode), two digits</td>
 <td><code>12</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>JJJJ-MM-TT</code></td>
 <td>date of the meeting (YYYY-MM-DD)</td>
 <td><code>1991-01-14</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>tHHMM</code></td>
 <td>start of the meeting, four digits; unknown = <code>t0000</code></td>
 <td><code>t1230</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>Typ</code></td>
 <td>document type (see below)</td>
 <td><code>WN</code></td>
@@ -2420,37 +2050,37 @@ change would invalidate both.</p>
 <h4><span class="nr">5.1.1</span> Document types</h4>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Abbreviation</th>
 <th>Meaning</th>
 <th>Typical use</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>WZ</code></td>
 <td>verbatim minutes, contemporary</td>
 <td>verbatim minutes taken down in shorthand or transcribed from tape at
 the time (e.g. CDU/CSU from the 5th electoral term)</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>WN</code></td>
 <td>verbatim minutes, subsequent</td>
 <td>transcribed subsequently from sound recordings by the editorial team
 (e.g. SPD from the 6th electoral term)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>EP</code></td>
 <td>summary minutes/minutes of results</td>
 <td>short minutes, minutes of results and summary minutes (e.g. FDP, CSU
 Land group)</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>VE</code></td>
 <td>list</td>
 <td>currently not used</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>AN</code></td>
 <td>other</td>
 <td>everything that does not fall under the other types (e.g. letters,
@@ -2468,30 +2098,30 @@ diary extracts as substitute records)</td>
 Each ID may occur only once in a file.</p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>What</th>
 <th>Pattern</th>
 <th>Example</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>document (<code>&lt;TEI&gt;</code>)</td>
 <td>file name without extension</td>
 <td><code>spd-12_1991-01-14-t1230_WN</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td>item in the session outline (<code>&lt;item&gt;</code>)</td>
 <td><code>…_SVP-[n]</code></td>
 <td><code>spd-12_1991-01-14-t1230_WN_SVP-1</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>section in the text of the minutes
 (<code>&lt;div type=&quot;SVP&quot;&gt;</code>)</td>
 <td><code>…_div_SVP-[n]</code></td>
 <td><code>spd-12_1991-01-14-t1230_WN_div_SVP-1</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td>note (<code>&lt;note&gt;</code>)</td>
 <td><code>…_[n]</code></td>
 <td><code>spd-12_1991-01-14-t1230_WN_17</code></td>
@@ -2516,24 +2146,24 @@ changed, because the permanent URL and DOI depend on them.</p>
 (header)</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Field</th>
 <th>Permitted values</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>&lt;idno type=&quot;Fraktion-Landesgruppe&quot;&gt;</code></td>
 <td><code>CDU/CSU</code>, <code>CDU</code>, <code>CSU</code>,
 <code>CSU-LG</code>, <code>SPD</code>, <code>FDP</code>,
 <code>Grüne</code>, <code>PDS</code> (which parliamentary group is
 permitted in which electoral term is checked by the Schematron)</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>&lt;idno type=&quot;wp&quot;&gt;</code></td>
 <td><code>01</code> to <code>15</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>&lt;idno type=&quot;sitzungsabfolge&quot;&gt;</code></td>
 <td><code>1</code> to <code>9</code> (sequential number if several
 meetings took place on one day)</td>
@@ -2547,72 +2177,72 @@ meetings took place on one day)</td>
 <h4><span class="nr">5.4.1</span> Structure</h4>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Element/attribute</th>
 <th>Value</th>
 <th>Meaning</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>div/@type</code></td>
 <td><code>SVPListe</code></td>
 <td>session outline (in the <code>&lt;front&gt;</code>)</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Anwesenheitsliste</code></td>
 <td>list of those present (in the <code>&lt;front&gt;</code>)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>Kopfdaten</code></td>
 <td>header data of the minutes (in the <code>&lt;front&gt;</code>)</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>SVP</code></td>
 <td>section for an item of the session outline (in the
 <code>&lt;body&gt;</code>)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>SVPsub</code></td>
 <td>subsection of an SVP – only sparingly and by agreement, if
 absolutely necessary for the structure</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Anhang</code></td>
 <td>annex to an SVP or to the minutes as a whole</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>list/@type</code></td>
 <td><code>SVP</code></td>
 <td>session outline</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>SVPsub</code></td>
 <td>subordinate list in the session outline – like
 <code>div/@type=&quot;SVPsub&quot;</code> only by agreement</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>Anwesenheitsliste</code></td>
 <td>list of those present</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Anwesenheitsliste_gegliedert</code></td>
 <td>structured list of those present</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>undefined</code></td>
 <td>other enumeration</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>hi/@rendition</code></td>
 <td><code>#smcap</code></td>
 <td>small capitals (capture the text normally in upper/lower case) –
@@ -2628,56 +2258,56 @@ values on <code>&lt;hi&gt;</code>, <code>&lt;p&gt;</code> and
 <h4><span class="nr">5.4.2</span> Names</h4>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Element/attribute</th>
 <th>Value</th>
 <th>Meaning</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>name/@type</code></td>
 <td><code>Person</code></td>
 <td>person</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Ort</code></td>
 <td>place (in the header: place of the meeting, address)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>Organisation</code></td>
 <td>in the header: publishing institution (KGParl); no longer used in
 the text (<code>&lt;term&gt;</code> there)</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Institution</code></td>
 <td>older value, replaced by <code>&lt;term&gt;</code> in the text</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>name/@role</code></td>
 <td><code>Sprecher</code></td>
 <td>person speaks</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Erwaehnung</code></td>
 <td>person is mentioned</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>Sitzungsleitung</code></td>
 <td>only in the header (<code>&lt;creation&gt;</code>): chair of the
 meeting</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Mitarbeiter-KGParl</code></td>
 <td>only in the header (editors)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>org/@role</code> (authority file)</td>
 <td><code>news</code>, <code>pol</code>, <code>com</code>,
 <code>soc</code></td>
@@ -2690,51 +2320,51 @@ meeting</td>
 <h4><span class="nr">5.4.3</span> Notes and references</h4>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Element/attribute</th>
 <th>Value</th>
 <th>Meaning</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>note/@type</code> (in the text)</td>
 <td><code>critical</code></td>
 <td>textual-critical note</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>comment</code></td>
 <td>explanatory note</td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><code>source</code></td>
 <td>note in the original: marks a remark of the original that is
 contained in the text</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>note/@type</code> (in the header)</td>
 <td><code>Kommentar-Edition</code>, <code>Erstveroeffentlichung</code>,
 <code>Verbundene-Protokolle</code></td>
 <td>notes on the edition, on the first publication, related minutes</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>seg/@type</code></td>
 <td><code>note</code></td>
 <td>passage to which a note refers</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>necrology</code></td>
 <td>obituary</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>ref/@type</code></td>
 <td><code>internal</code></td>
 <td>reference within the edition</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>external</code></td>
 <td>reference to a source outside the edition</td>
@@ -2746,79 +2376,79 @@ contained in the text</td>
 <h4><span class="nr">5.4.4</span> Bibliographic references (<code>bibl/@type</code>)</h4>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Value</th>
 <th>Meaning</th>
 <th>Addition</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>single-item</code></td>
 <td>monograph, journal article, edited volume</td>
 <td><code>corresp</code> = Zotero key</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>series-item</code></td>
 <td>journals, newspapers, reference works</td>
 <td><code>corresp</code> = Zotero key or URL</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>item-in-archive</code></td>
 <td>archival material</td>
 <td>–</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>dip</code></td>
 <td>parliamentary materials in the DIP (procedures, printed papers,
 plenary records of the Bundestag and Bundesrat) –
 <strong>preferred</strong></td>
 <td><code>&lt;ref type=&quot;external&quot;&gt;</code> with DIP permalink</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>kbp</code></td>
 <td>cabinet minutes of the Federal Government</td>
 <td><code>&lt;ref type=&quot;external&quot;&gt;</code> with permalink of the
 Federal Archives</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>bgbl</code></td>
 <td>Federal Law Gazette (Bundesgesetzblatt)</td>
 <td>–</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>VOBl</code></td>
 <td>official and law gazettes other than the BGBl.</td>
 <td><code>corresp</code> = URL, if online</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>Parl-Prot</code></td>
 <td>plenary records of other parliaments (e.g. Land parliaments)</td>
 <td>–</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>online</code></td>
 <td>online sources</td>
 <td><code>corresp</code> = URL</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>btp</code></td>
 <td>plenary records of the Bundestag</td>
 <td><code>&lt;ref target=&quot;WP/Nr&quot;&gt;</code>; valid alongside
 <code>dip</code> (preferred: <code>dip</code>)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>btd</code></td>
 <td>printed papers of the Bundestag</td>
 <td><code>&lt;ref target=&quot;WP/Nr&quot;&gt;</code>; valid alongside
 <code>dip</code> (preferred: <code>dip</code>)</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code>brp</code></td>
 <td>plenary records of the Bundesrat</td>
 <td>valid alongside <code>dip</code> (preferred: <code>dip</code>)</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>brd</code></td>
 <td>printed papers of the Bundesrat</td>
 <td>valid alongside <code>dip</code> (preferred: <code>dip</code>)</td>
@@ -2830,24 +2460,24 @@ Federal Archives</td>
 <h4><span class="nr">5.4.5</span> Source (header)</h4>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Element/attribute</th>
 <th>Value</th>
 <th>Meaning</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>object/@type</code></td>
 <td><code>Papier</code></td>
 <td>written original</td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td><code>Audio</code></td>
 <td>sound recording</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code>pause/@dur</code></td>
 <td><code>PT[hh]H[mm]M[ss]S</code></td>
 <td>duration according to ISO 8601, e.g. <code>PT01H10M11S</code>,
