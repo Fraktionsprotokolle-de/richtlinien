@@ -359,7 +359,7 @@ Schlagwörter</a></li>
 <h1>Editionsrichtlinien – Handbuch für die Bearbeitung</h1>
 <p>Anleitung für die Bearbeiter:innen der Online-Edition »Fraktionen im
 Deutschen Bundestag 1949–2005«.</p>
-<p><strong>Stand:</strong> 18. Dezember 2026</p>
+<p><strong>Stand:</strong> 21. Dezember 2026</p>
 <p><strong>Aufbau</strong></p>
 <table>
 <thead>
@@ -3649,12 +3649,15 @@ der Web-Bibliothek:</p>
 </section>
 </main>
 </div>
-<footer class="web-fuss"><span>Stand: 18. Dezember 2026 · Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a></span><span class="web-fuss-links"><a href="https://kgparl.de/impressum/" target="_blank" rel="noopener">Impressum</a><a href="https://kgparl.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a><a href="https://fraktionsprotokolle.de/" target="_blank" rel="noopener">fraktionsprotokolle.de</a></span></footer>
+<footer class="web-fuss"><span>Stand: 21. Dezember 2026 · Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a></span><span class="web-fuss-links"><a href="https://kgparl.de/impressum/" target="_blank" rel="noopener">Impressum</a><a href="https://kgparl.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a><a href="https://fraktionsprotokolle.de/" target="_blank" rel="noopener">fraktionsprotokolle.de</a></span></footer>
 <script>
 /* Klappbares Menü links (wird von build.py in die HTML-Fassungen eingebunden).
    Jeder Eintrag mit Unterpunkten bekommt ein Dreieck zum Auf- und Zuklappen.
    Der Abschnitt, in dem man gerade liest, wird hervorgehoben und im Menü aufgeklappt;
-   automatisch Aufgeklapptes schließt sich wieder, von Hand Aufgeklapptes bleibt offen. */
+   automatisch Aufgeklapptes schließt sich wieder, von Hand Aufgeklapptes bleibt offen.
+   Ein angeklickter Eintrag (oder die Sprungmarke in der Adresse) wird sofort hervorgehoben,
+   auch am Seitenende, wo kurze letzte Abschnitte nicht mehr bis oben scrollen können.
+   Steht das Menü über dem Text (schmale Fenster), klappt es nicht automatisch, damit der Text nicht verrutscht. */
 (function () {
   var nav = document.getElementById('TOC');
   if (!nav) return;
@@ -3697,7 +3700,7 @@ der Web-Bibliothek:</p>
       li.classList.remove('auto');
       setze(li, a === '1');
     });
-    if (a === '0') { aktiv = null; pruefe(); }
+    if (a === '0') { markiere(null); pruefe(); }
   });
   nav.insertBefore(leiste, nav.firstChild);
 
@@ -3707,9 +3710,17 @@ der Web-Bibliothek:</p>
     links[decodeURIComponent(a.getAttribute('href').slice(1))] = a;
   });
   var abschnitte = [].slice.call(document.querySelectorAll('section[id]')).filter(function (s) { return links[s.id]; });
-  var aktiv = null;
+  var aktiv = null;   // hervorgehobener Link
+  var ziel = null;    // angeklickter bzw. angesprungener Abschnitt
+  var sperre = false, sperrUhr = null;
+
+  function seitlich() {
+    var pos = getComputedStyle(nav).position;
+    return pos === 'fixed' || pos === 'sticky';
+  }
 
   function zeige(a) {
+    if (!seitlich()) return;   // Menü über dem Text: nicht auf- und zuklappen
     var vorfahren = [];
     for (var el = a.parentNode; el && el !== nav; el = el.parentNode) if (el.tagName === 'LI') vorfahren.push(el);
     nav.querySelectorAll('li.auto').forEach(function (li) {
@@ -3718,33 +3729,82 @@ der Web-Bibliothek:</p>
     vorfahren.forEach(function (li) {
       if (li.classList.contains('hat-kinder') && !li.classList.contains('auf')) { li.classList.add('auto'); setze(li, true); }
     });
-    var pos = getComputedStyle(nav).position;
-    if (pos === 'fixed' || pos === 'sticky') {
-      var r = a.getBoundingClientRect(), n = nav.getBoundingClientRect();
-      if (r.top < n.top + 40 || r.bottom > n.bottom - 20) nav.scrollTop += r.top - n.top - nav.clientHeight / 3;
-    }
+    var r = a.getBoundingClientRect(), n = nav.getBoundingClientRect();
+    if (r.top < n.top + 40 || r.bottom > n.bottom - 20) nav.scrollTop += r.top - n.top - nav.clientHeight / 3;
   }
 
-  function pruefe() {
-    var kopf = document.querySelector('nav.web-nav-bar') || document.querySelector('header.web-kopf');
-    var grenze = (kopf ? kopf.offsetHeight : 0) + 100, akt = null;
-    for (var i = 0; i < abschnitte.length; i++) {
-      if (abschnitte[i].getBoundingClientRect().top <= grenze) akt = abschnitte[i]; else break;
-    }
-    var a = akt ? links[akt.id] : null;
-    if (a === aktiv) return;
+  function markiere(a) {
     if (aktiv) aktiv.classList.remove('aktiv');
     aktiv = a;
     if (a) { a.classList.add('aktiv'); zeige(a); }
   }
 
+  // Abschnitt zu einer Sprungmarke: der Abschnitt selbst oder der nächste umgebende im Menü
+  function abschnittVon(id) {
+    var el = id ? document.getElementById(id) : null;
+    for (; el && el !== document.body; el = el.parentNode) if (el.id && links[el.id] && el.tagName === 'SECTION') return el;
+    return null;
+  }
+
+  function pruefe() {
+    if (sperre) return;
+    var kopf = document.querySelector('nav.web-nav-bar') || document.querySelector('header.web-kopf');
+    var grenze = (kopf ? kopf.offsetHeight : 0) + 100, akt = null, i;
+    for (i = 0; i < abschnitte.length; i++) {
+      if (abschnitte[i].getBoundingClientRect().top <= grenze) akt = abschnitte[i]; else break;
+    }
+    var hoehe = window.innerHeight;
+    var unten = window.scrollY + hoehe >= document.documentElement.scrollHeight - 2;
+    if (unten) {
+      // Am Seitenende erreichen die letzten Abschnitte die Grenze nicht mehr:
+      // den angeklickten nehmen, wenn er zu sehen ist, sonst den letzten sichtbaren.
+      var zt = ziel ? ziel.getBoundingClientRect().top : -1;
+      if (ziel && zt >= 0 && zt < hoehe) akt = ziel;
+      else for (i = abschnitte.length - 1; i >= 0; i--) {
+        if (abschnitte[i].getBoundingClientRect().top < hoehe - 40) { akt = abschnitte[i]; break; }
+      }
+    } else if (ziel && akt !== ziel) {
+      // Folgt dem angeklickten Abschnitt gleich ein Unterabschnitt, bleibt der angeklickte markiert.
+      if (akt && ziel.contains(akt)) akt = ziel; else ziel = null;   // sonst: weggescrollt
+    }
+    var a = akt ? links[akt.id] : null;
+    if (a !== aktiv) markiere(a);
+  }
+
+  // Während der Browser zum Ziel scrollt, nicht neu berechnen; danach einmal prüfen.
+  function sperren(ms) {
+    sperre = true;
+    clearTimeout(sperrUhr);
+    sperrUhr = setTimeout(function () { sperre = false; pruefe(); }, ms);
+  }
+
+  function springe(id) {
+    var s = abschnittVon(id);
+    if (!s) return;
+    ziel = s;
+    markiere(links[s.id]);
+    sperren(1000);
+  }
+
+  nav.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (a) springe(decodeURIComponent(a.getAttribute('href').slice(1)));
+  });
+  window.addEventListener('hashchange', function () {
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!ziel || ziel.id !== id) springe(id);
+  });
+
   var geplant = false;
   window.addEventListener('scroll', function () {
+    if (sperre) { sperren(150); return; }
     if (geplant) return;
     geplant = true;
     requestAnimationFrame(function () { geplant = false; pruefe(); });
   }, { passive: true });
-  pruefe();
+
+  if (location.hash) springe(decodeURIComponent(location.hash.slice(1)));
+  else pruefe();
 })();
 </script>
 </body>
